@@ -1,9 +1,9 @@
 {
-  "versionCode": 8,
-  "versionName": "0.0.7",
-  "fileName": "tfilm-v0.0.7-release.apk",
-  "downloadUrl": "https://github.com/arnpacc/tfilm-updates/releases/download/v0.0.7/tfilm-v0.0.7-release.apk",
+  "versionCode": 9,
+  "versionName": "0.0.8",
+  "fileName": "tfilm-v0.0.8-release.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/main/releases/tfilm-v0.0.8-release.apk",
   "mandatory": true,
-  "changelog": "توضیحات نسخه جدید",
-  "sha256": "137a44d28dc81647c4abe9a8a188f477fd2f7c51685ca96fe38834daa93279cb"
+  "changelog": "fix some reported bugs",
+  "sha256": "9be46be90aa1d68cd65cbaee477b58cae208598a255c6c52311dfc2e74c91f03"
 }

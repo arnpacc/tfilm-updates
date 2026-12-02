@@ -8,7 +8,7 @@
 tfilm-updates/
 ├── update.json
 └── releases/
-    └── (فایل‌های APK را در بخش GitHub Releases آپلود کنید، نه مستقیم در Git)
+    └── tfilm-vX.Y.Z-release.apk
 ```
 
 ## مراحل انتشار نسخه جدید
@@ -17,5 +17,5 @@ tfilm-updates/
 2. مقدار SHA-256 فایل APK را محاسبه کنید:
    - در لینوکس/مک: `sha256sum tfilm-vX.Y.Z-release.apk`
    - در ویندوز (PowerShell): `Get-FileHash tfilm-vX.Y.Z-release.apk -Algorithm SHA256`
-3. در GitHub در این مخزن یک **Release** جدید با تگ `vX.Y.Z` بسازید و فایل `tfilm-vX.Y.Z-release.apk` را به آن پیوست (Attach) کنید.
-4. فایل `update.json` را با `versionCode`، `versionName`، `fileName`، لینک مستقیم دانلود GitHub Releases، `sha256` و `changelog` بروزرسانی و Commit کنید.
+3. فایل APK را در مسیر `releases/` این مخزن قرار دهید.
+4. فایل `update.json` را با `versionCode`، `versionName`، `fileName`، لینک مستقیم دانلود از شاخه `main` (`https://raw.githubusercontent.com/arnpacc/tfilm-updates/main/releases/<filename>`)، `sha256` و `changelog` بروزرسانی و Commit کنید.
