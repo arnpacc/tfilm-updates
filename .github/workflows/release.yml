@@ -1,0 +1,38 @@
+name: Auto Release APK
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'update.json'
+      - 'releases/*.apk'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Read release metadata from update.json
+        id: meta
+        run: |
+          VERSION=$(jq -r '.versionName' update.json)
+          FILE=$(jq -r '.fileName' update.json)
+          CHANGELOG=$(jq -r '.changelog // ""' update.json)
+          echo "tag=v$VERSION" >> "$GITHUB_OUTPUT"
+          echo "file=releases/$FILE" >> "$GITHUB_OUTPUT"
+          echo "changelog=$CHANGELOG" >> "$GITHUB_OUTPUT"
+
+      - name: Create or update GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.meta.outputs.tag }}
+          name: tfilm ${{ steps.meta.outputs.tag }}
+          body: ${{ steps.meta.outputs.changelog }}
+          files: ${{ steps.meta.outputs.file }}
+          overwrite_files: true
