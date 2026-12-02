@@ -3,7 +3,7 @@
   "versionName": "0.0.7",
   "fileName": "tfilm-v0.0.7-release.apk",
   "downloadUrl": "https://github.com/arnpacc/tfilm-updates/releases/download/v0.0.7/tfilm-v0.0.7-release.apk",
-  "mandatory": false,
+  "mandatory": true,
   "changelog": "توضیحات نسخه جدید",
   "sha256": "137a44d28dc81647c4abe9a8a188f477fd2f7c51685ca96fe38834daa93279cb"
 }

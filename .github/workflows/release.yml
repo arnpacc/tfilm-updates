@@ -36,3 +36,15 @@ jobs:
           body: ${{ steps.meta.outputs.changelog }}
           files: ${{ steps.meta.outputs.file }}
           overwrite_files: true
+
+      - name: Delete previous releases and tags
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CURRENT_TAG: ${{ steps.meta.outputs.tag }}
+        run: |
+          for tag in $(gh release list --limit 50 --json tagName -q '.[].tagName'); do
+            if [ "$tag" != "$CURRENT_TAG" ]; then
+              echo "Deleting old release and tag: $tag"
+              gh release delete "$tag" --yes --cleanup-tag || true
+            fi
+          done
