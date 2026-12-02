@@ -1,9 +1,0 @@
-{
-  "versionCode": 9,
-  "versionName": "0.0.8",
-  "fileName": "tfilm-v0.0.8-release.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/main/releases/tfilm-v0.0.8-release.apk",
-  "mandatory": true,
-  "changelog": "fix some reported bugs",
-  "sha256": "9be46be90aa1d68cd65cbaee477b58cae208598a255c6c52311dfc2e74c91f03"
-}
