@@ -1,0 +1,9 @@
+﻿{
+    "versionCode":  6,
+    "versionName":  "0.0.6",
+    "fileName":  "tfilm-v0.0.6-release.apk",
+    "downloadUrl":  "https://github.com/arnpacc/tfilm-updates/releases/download/v0.0.6/tfilm-v0.0.6-release.apk",
+    "mandatory":  false,
+    "changelog":  "تحول کامل رابط کاربری به سبک مینیمال OLED، کپسول فرمان پویا با ادامه تماشای زنده، حالت کشف سوایپی، پیش‌نمایش فوری و یکدست‌سازی فونت استعداد و زبان فارسی",
+    "sha256":  "b554c6ed6d97427616dc4b0e0a507cba0deea160a9196bf3c34a32f6dc119a28"
+}
