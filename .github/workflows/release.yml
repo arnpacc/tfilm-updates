@@ -1,6 +1,7 @@
 name: Auto Release APK
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - release
@@ -17,6 +18,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: release
 
       - name: Read release metadata from update.json
         id: meta
