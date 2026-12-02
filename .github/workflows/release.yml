@@ -16,20 +16,47 @@ jobs:
   release:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-        with:
-          ref: release
-
-      - name: Read release metadata from update.json
+      - name: Download and verify release APK
         id: meta
         run: |
-          VERSION=$(jq -r '.versionName' update.json)
-          FILE=$(jq -r '.fileName' update.json)
+          set -euo pipefail
+          REPOSITORY="$GITHUB_REPOSITORY"
+          METADATA_URL="https://raw.githubusercontent.com/$REPOSITORY/release/update.json"
+          curl --fail --silent --show-error --location --retry 3 "$METADATA_URL" --output update.json
+
+          VERSION=$(jq -er '.versionName | strings | select(test("^[0-9]+\\.[0-9]+\\.[0-9]+$"))' update.json)
+          FILE=$(jq -er '.fileName | strings | select(length > 0)' update.json)
+          EXPECTED_FILE="tfilm-v${VERSION}-release.apk"
+          if [[ "$FILE" != "$EXPECTED_FILE" ]]; then
+            echo "Unexpected APK filename in update.json: $FILE" >&2
+            exit 1
+          fi
+
+          SHA256=$(jq -er '.sha256 | strings | ascii_downcase | select(test("^[0-9a-f]{64}$"))' update.json)
+          DOWNLOAD_URL=$(jq -er '.downloadUrl | strings' update.json)
+          EXPECTED_URL="https://raw.githubusercontent.com/$REPOSITORY/release/releases/$FILE"
+          if [[ "$DOWNLOAD_URL" != "$EXPECTED_URL" ]]; then
+            echo "APK download URL does not match the release branch: $DOWNLOAD_URL" >&2
+            exit 1
+          fi
+
+          mkdir -p releases
+          curl --fail --silent --show-error --location --retry 3 "$DOWNLOAD_URL" --output "releases/$FILE"
+          ACTUAL_SHA256=$(sha256sum "releases/$FILE" | cut -d ' ' -f 1)
+          if [[ "$ACTUAL_SHA256" != "$SHA256" ]]; then
+            echo "APK SHA-256 does not match update.json." >&2
+            exit 1
+          fi
+
           CHANGELOG=$(jq -r '.changelog // ""' update.json)
           echo "tag=v$VERSION" >> "$GITHUB_OUTPUT"
           echo "file=releases/$FILE" >> "$GITHUB_OUTPUT"
-          echo "changelog=$CHANGELOG" >> "$GITHUB_OUTPUT"
+          DELIMITER=$(openssl rand -hex 16)
+          {
+            echo "changelog<<$DELIMITER"
+            echo "$CHANGELOG"
+            echo "$DELIMITER"
+          } >> "$GITHUB_OUTPUT"
 
       - name: Create or update GitHub Release
         uses: softprops/action-gh-release@v2
@@ -37,6 +64,7 @@ jobs:
           tag_name: ${{ steps.meta.outputs.tag }}
           name: tfilm ${{ steps.meta.outputs.tag }}
           body: ${{ steps.meta.outputs.changelog }}
+          target_commitish: release
           files: ${{ steps.meta.outputs.file }}
           overwrite_files: true
 
@@ -45,9 +73,9 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           CURRENT_TAG: ${{ steps.meta.outputs.tag }}
         run: |
-          for tag in $(gh release list --limit 50 --json tagName -q '.[].tagName'); do
+          for tag in $(gh release list --repo "$GITHUB_REPOSITORY" --limit 50 --json tagName -q '.[].tagName'); do
             if [ "$tag" != "$CURRENT_TAG" ]; then
               echo "Deleting old release and tag: $tag"
-              gh release delete "$tag" --yes --cleanup-tag || true
+              gh release delete "$tag" --repo "$GITHUB_REPOSITORY" --yes --cleanup-tag || true
             fi
           done
