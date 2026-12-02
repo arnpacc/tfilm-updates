@@ -3,7 +3,7 @@ name: Auto Release APK
 on:
   push:
     branches:
-      - main
+      - release
     paths:
       - 'update.json'
       - 'releases/*.apk'

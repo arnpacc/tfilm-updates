@@ -1,6 +1,6 @@
 # tfilm-updates
 
-مخزن عمومی انتشار نسخه‌های اپلیکیشن اندروید و اندروید تی‌وی **tfilm**.
+مخزن عمومی انتشار نسخه‌های اپلیکیشن اندروید و اندروید تی‌وی **tfilm**. فایل‌های انتشار در شاخه `release` نگهداری می‌شوند؛ شاخه `main` فقط شامل کد و مستندات انتشار است.
 
 ## ساختار مخزن
 
@@ -18,4 +18,4 @@ tfilm-updates/
    - در لینوکس/مک: `sha256sum tfilm-vX.Y.Z-release.apk`
    - در ویندوز (PowerShell): `Get-FileHash tfilm-vX.Y.Z-release.apk -Algorithm SHA256`
 3. فایل APK را در مسیر `releases/` این مخزن قرار دهید.
-4. فایل `update.json` را با `versionCode`، `versionName`، `fileName`، لینک مستقیم دانلود از شاخه `main` (`https://raw.githubusercontent.com/arnpacc/tfilm-updates/main/releases/<filename>`)، `sha256` و `changelog` بروزرسانی و Commit کنید.
+4. فایل `update.json` را در شاخه `release` با `versionCode`، `versionName`، `fileName`، لینک مستقیم دانلود از همان شاخه (`https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/<filename>`)، `sha256` و `changelog` بروزرسانی و Commit کنید.
