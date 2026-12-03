@@ -1,9 +1,9 @@
 {
-  "versionCode": 33,
-  "versionName": "0.0.32",
-  "fileName": "tfilm-v0.0.32-release.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.0.32-release.apk",
+  "versionCode": 34,
+  "versionName": "0.0.33",
+  "fileName": "tfilm-v0.0.33-release.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.0.33-release.apk",
   "mandatory": true,
-  "changelog": "نمایش کاور اصلی با تمام ارتفاع در نیمی از فضای کاور صفحهٔ خانه",
-  "sha256": "ca6b1abc0ffd7cf9170eb9830f72b81ebd6750a47b71f75fc6b2025b04d62ff6"
+  "changelog": "حذف تصویر پس‌زمینهٔ قدیمی کاور؛ نمایش پوستر تمام‌قد در نیمهٔ صفحه",
+  "sha256": "7abb38a007a84fbcbbbfda55e33fee1885d5f31952ca5fba95a0a292eb7b3d15"
 }
