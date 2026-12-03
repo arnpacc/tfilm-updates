@@ -1,9 +1,9 @@
 {
-  "versionCode": 43,
-  "versionName": "0.0.42",
-  "fileName": "tfilm-v0.0.42-release.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.0.42-release.apk",
+  "versionCode": 45,
+  "versionName": "0.0.44",
+  "fileName": "tfilm-v0.0.44-release.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.0.44-release.apk",
   "mandatory": true,
-  "changelog": "بهبود بخش عوامل، حذف دکمه تکراری تیزر و انتقال لوگو به نوار ناوبری",
-  "sha256": "9c3ccac5d38f662edc808b3558ca9e9a5d3979d99f34ac35ee4869c96346a558"
+  "changelog": "نسخه نهایی با تغییرات جدید",
+  "sha256": "e2fc861c81e6322bba86e11e22e544f054a3a219ed655ba865bf2e649d069c08"
 }
