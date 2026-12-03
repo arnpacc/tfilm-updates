@@ -1,9 +1,9 @@
 {
-  "versionCode": 38,
-  "versionName": "0.0.37",
-  "fileName": "tfilm-v0.0.37-release.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.0.37-release.apk",
+  "versionCode": 39,
+  "versionName": "0.0.38",
+  "fileName": "tfilm-v0.0.38-release.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.0.38-release.apk",
   "mandatory": true,
-  "changelog": "چیدمان ژانرها و کشورها در نیمهٔ خالی کاور صفحهٔ فیلم",
-  "sha256": "5c3fe838062c050acd2a9c1a5e0f868850f3ed0bf483387b42f02e8f01ef769f"
+  "changelog": "پاک‌سازی اطلاعات تکراری از خلاصه و نمایش رده سنی، زبان و فرمت در کاور",
+  "sha256": "142483e4be47e36cfcaad4d03474f4d5d98887248e8d56f74c1d3f6cb1ca08b3"
 }
