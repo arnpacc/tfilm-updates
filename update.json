@@ -1,9 +1,9 @@
 {
-  "versionCode": 14,
-  "versionName": "0.0.13",
-  "fileName": "tfilm-v0.0.13-release.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.0.13-release.apk",
+  "versionCode": 15,
+  "versionName": "0.0.14",
+  "fileName": "tfilm-v0.0.14-release.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.0.14-release.apk",
   "mandatory": true,
-  "changelog": "حذف تنظیمات پخش، انتخاب پخش‌کننده در هر بار، جابه‌جایی ۱۰ ثانیه‌ای و رنگ تأکیدی جدید با کنتراست بهتر",
-  "sha256": "2801bdf48510205160fd2b2468d93aba2af7d79627b9e5e3160dc8a133b6c1e9"
+  "changelog": "بهبود عملکرد، رفع اشکالات و بروزرسانی رابط کاربری",
+  "sha256": "2211d959ac784d8aa884328b40decb3d1fbc9e5da4a93eeaa5ba8170a967fe8f"
 }
