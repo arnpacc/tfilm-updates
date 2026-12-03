@@ -4,6 +4,6 @@
   "fileName": "tfilm-v0.0.44-release.apk",
   "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.0.44-release.apk",
   "mandatory": true,
-  "changelog": "نسخه نهایی با تغییرات جدید",
-  "sha256": "e2fc861c81e6322bba86e11e22e544f054a3a219ed655ba865bf2e649d069c08"
+  "changelog": "رفع ناسازگاری نسخه و امضای بسته بروزرسانی",
+  "sha256": "ec64e0170fb5dd6aebf65e944f6d2b70b0dfb9709a9ec5e7f1953f524527eb4a"
 }
