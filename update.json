@@ -1,9 +1,9 @@
 {
-  "versionCode": 41,
-  "versionName": "0.0.40",
-  "fileName": "tfilm-v0.0.40-release.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.0.40-release.apk",
+  "versionCode": 42,
+  "versionName": "0.0.41",
+  "fileName": "tfilm-v0.0.41-release.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.0.41-release.apk",
   "mandatory": true,
-  "changelog": "بهبود نمایش عنوان فیلم و جابه‌جایی دکمه‌های خانه",
-  "sha256": "03e33b8d98869ebee1961df3d6708477b6a76f4b2dd53cd5b9ef009bb8d1a56d"
+  "changelog": "انتقال امتیاز و کنترل‌های ورق‌زدن به بخش خالی کاور خانه",
+  "sha256": "289e62e36befe404e49b7a16f9d7f8ac51d59193839b044248bef96e8891157f"
 }
