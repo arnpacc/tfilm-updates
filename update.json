@@ -1,9 +1,9 @@
 {
-  "versionCode": 28,
-  "versionName": "0.0.27",
-  "fileName": "tfilm-v0.0.27-release.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.0.27-release.apk",
+  "versionCode": 29,
+  "versionName": "0.0.28",
+  "fileName": "tfilm-v0.0.28-release.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.0.28-release.apk",
   "mandatory": true,
-  "changelog": "افزودن کپسول به نام فیلم در کاور اصلی",
-  "sha256": "cde36c6be67bbbd120aec83c8ea00097d4ee6d354f02ed9eef10e4c308aa46f5"
+  "changelog": "بهبود کاور صفحه فیلم و کنترل‌های پخش",
+  "sha256": "5f843948ab82ca008073944910d68042989d0636a932702f77d7bd2b5a165911"
 }
