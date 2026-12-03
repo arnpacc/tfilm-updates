@@ -1,9 +1,9 @@
 {
-  "versionCode": 39,
-  "versionName": "0.0.38",
-  "fileName": "tfilm-v0.0.38-release.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.0.38-release.apk",
+  "versionCode": 40,
+  "versionName": "0.0.39",
+  "fileName": "tfilm-v0.0.39-release.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.0.39-release.apk",
   "mandatory": true,
-  "changelog": "پاک‌سازی اطلاعات تکراری از خلاصه و نمایش رده سنی، زبان و فرمت در کاور",
-  "sha256": "142483e4be47e36cfcaad4d03474f4d5d98887248e8d56f74c1d3f6cb1ca08b3"
+  "changelog": "بهبود چیدمان خانه و حذف امتیازها از خلاصه داستان",
+  "sha256": "2276363daa78f7f18aa60a9ec01a31a3b588494bddf6366bd14eee3d285baf80"
 }
