@@ -1,9 +1,9 @@
 {
-  "versionCode": 12,
-  "versionName": "0.0.11",
-  "fileName": "tfilm-v0.0.11-release.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.0.11-release.apk",
+  "versionCode": 13,
+  "versionName": "0.0.12",
+  "fileName": "tfilm-v0.0.12-release.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.0.12-release.apk",
   "mandatory": true,
-  "changelog": "رفع مشکل بررسی اجباری بروزرسانی هنگام بازشدن برنامه",
-  "sha256": "a9586d9b0a6b5c40106a0c7b2bbc0d63ac0d8da112da187a553762bc542efae2"
+  "changelog": "بهبود چیدمان صفحه خانه و نمایش داستان فیلم‌ها",
+  "sha256": "49980ba3f81553be8562b70cfa3933b3685709a28d612d4301cb5cdc16a97f87"
 }
