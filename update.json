@@ -1,9 +1,9 @@
 {
-  "versionCode": 25,
-  "versionName": "0.0.24",
-  "fileName": "tfilm-v0.0.24-release.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.0.24-release.apk",
+  "versionCode": 26,
+  "versionName": "0.0.25",
+  "fileName": "tfilm-v0.0.25-release.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.0.25-release.apk",
   "mandatory": true,
-  "changelog": "بازطراحی جستجوی کشورها، نمایش امتیاز IMDb، صفحه جزئیات و شناسه جدید برنامه",
-  "sha256": "45ef258b0a399caf3a3a67230c56879d2d498446f8800232a5500b9c18585838"
+  "changelog": "بازطراحی کاور صفحه فیلم و رفع اشکالات رابط کاربری",
+  "sha256": "3a7ceb85ffc598c8c702a5d9b4bd9f8913bbbc18a331a6bedbbe32dd06ff576e"
 }
