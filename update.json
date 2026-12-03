@@ -1,9 +1,9 @@
 {
-  "versionCode": 30,
-  "versionName": "0.0.29",
-  "fileName": "tfilm-v0.0.29-release.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.0.29-release.apk",
+  "versionCode": 31,
+  "versionName": "0.0.30",
+  "fileName": "tfilm-v0.0.30-release.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.0.30-release.apk",
   "mandatory": true,
-  "changelog": "فارسی‌سازی و ساده‌سازی پنجره به‌روزرسانی؛ بهبود چیدمان کاور و نمایش تیزر",
-  "sha256": "60e57052917e9c3486684729ed09de6eaad685e13ed71c280162710f27b27e1a"
+  "changelog": "تغییر شناسه توسعه‌دهنده در بخش تنظیمات",
+  "sha256": "c185c5ff4182a19a94f0710a424e658266830dc8683fc0f3703603129f5e034a"
 }
