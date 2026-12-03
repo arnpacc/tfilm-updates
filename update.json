@@ -1,9 +1,9 @@
 {
-  "versionCode": 36,
-  "versionName": "0.0.35",
-  "fileName": "tfilm-v0.0.35-release.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.0.35-release.apk",
+  "versionCode": 37,
+  "versionName": "0.0.36",
+  "fileName": "tfilm-v0.0.36-release.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.0.36-release.apk",
   "mandatory": true,
-  "changelog": "جابجایی جایگاه آیکون برگشت و افزودن به پلی‌لیست در صفحهٔ فیلم",
-  "sha256": "bd3a67969747157cb34bfaebc3f21d0eb83f076736810f75bb015ab2d3ee96e1"
+  "changelog": "اصلاح جهت فلش برگشت، انتقال امتیاز کنار عنوان و چیدمان خودکار ژانرها در کاور",
+  "sha256": "b8c61775643a34e72547853bb13fc691e547b9947c40b5277c46862147a1bced"
 }
