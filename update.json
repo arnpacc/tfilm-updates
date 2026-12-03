@@ -1,9 +1,9 @@
 {
-  "versionCode": 22,
-  "versionName": "0.0.21",
-  "fileName": "tfilm-v0.0.21-release.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.0.21-release.apk",
+  "versionCode": 24,
+  "versionName": "0.0.23",
+  "fileName": "tfilm-v0.0.23-release.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.0.23-release.apk",
   "mandatory": true,
-  "changelog": "اصلاح چیدمان کاورهای خانه، نمایش LTR ردیف عنوان و امتیاز، و بهبود تجربه کاربری",
-  "sha256": "456269050bfa4280906252ef793a88193f81618fd0b7a26e141e424d4d88c716"
+  "changelog": "بهبود کنترل‌های پخش، چیدمان صدا و زیرنویس و انتقال پشتیبان‌گیری به تنظیمات",
+  "sha256": "40aba32384306b86f98af300fe27752cb81925f9e25501bb7f3245b8787aa2eb"
 }
