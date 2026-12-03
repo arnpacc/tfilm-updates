@@ -1,9 +1,9 @@
 {
-  "versionCode": 26,
-  "versionName": "0.0.25",
-  "fileName": "tfilm-v0.0.25-release.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.0.25-release.apk",
+  "versionCode": 27,
+  "versionName": "0.0.26",
+  "fileName": "tfilm-v0.0.26-release.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.0.26-release.apk",
   "mandatory": true,
-  "changelog": "بازطراحی کاور صفحه فیلم و رفع اشکالات رابط کاربری",
-  "sha256": "3a7ceb85ffc598c8c702a5d9b4bd9f8913bbbc18a331a6bedbbe32dd06ff576e"
+  "changelog": "اصلاح جایگاه کنترل‌های پخش و پایدارسازی حالت تمام‌صفحه",
+  "sha256": "ebea5c4868443ce58902d7129b4d099b92a316448db72d905a4f6cf9b174c4a5"
 }
