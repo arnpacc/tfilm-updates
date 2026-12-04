@@ -1,9 +1,9 @@
 {
-  "versionCode": 46,
-  "versionName": "0.0.45",
-  "fileName": "tfilm-v0.0.45-release.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.0.45-release.apk",
+  "versionCode": 49,
+  "versionName": "0.0.48",
+  "fileName": "tfilm-v0.0.48-release.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.0.48-release.apk",
   "mandatory": true,
-  "changelog": "نسخه آزمایشی بروزرسانی جدید",
-  "sha256": "f9eef247dd44c1ce18c43ea6c40837263e0d14abb45802f62c83def3a7d12b01"
+  "changelog": "نسخه نهایی 0.0.48",
+  "sha256": "aadb1d2a3e13504a2bf5fd1937909178afea16c2865ad663ffe5470e6f31d6c4"
 }
