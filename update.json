@@ -1,9 +1,9 @@
 {
-  "versionCode": 64,
-  "versionName": "0.0.63",
-  "fileName": "tfilm-v0.0.63-release.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.0.63-release.apk",
+  "versionCode": 65,
+  "versionName": "0.0.64",
+  "fileName": "tfilm-v0.0.64-release.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.0.64-release.apk",
   "mandatory": true,
   "changelog": "بهبود عملکرد، رفع اشکالات و بروزرسانی رابط کاربری",
-  "sha256": "e59aa504489c1ecfc1a7fc165a5e723ef02327636f101eb48ed36fbe7aa9b9fd"
+  "sha256": "a91a7c07b47f7ecfa58b28b51b343ca8b70085fb8efefa6c433400ac21203855"
 }
