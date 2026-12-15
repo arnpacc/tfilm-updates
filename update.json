@@ -1,10 +1,10 @@
 {
-  "versionCode": 79,
-  "versionName": "0.0.78",
-  "fileName": "tfilm-v0.0.78-release.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.0.78-release.apk",
+  "versionCode": 80,
+  "versionName": "0.0.79",
+  "fileName": "tfilm-v0.0.79-release.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.0.79-release.apk",
   "mandatory": true,
-  "changelog": "• بهبود پنجره تازه‌های نسخه و خواندن تغییرات از changelog\n• بهبود عملکرد پخش‌کننده ویدیو و نمایش زیرنویس\n• بهبود بخش علاقه‌مندی‌ها و مدیریت پلی‌لیست‌ها\n• بهبود طراحی و انیمیشن‌های صفحه خوشامدگویی\n• بروزرسانی طراحی نوار ناوبری و آیکون‌های برنامه",
-  "sha256": "cd9727d43a295d6f0ab1f67d64802b58348e3572f6114f0dcbf325fc4d1cd83a",
-  "sourceCommit": "38a6afcef48c21cfec20edc5119de6c44378201b"
+  "changelog": "• رفع مشکل نمایش و کنتراست متن‌های بخش ویژه هنگام تغییر تم\n• بروزرسانی طراحی نوار ناوبری و آیکون‌های برنامه\n• بهبود رابط کاربری و عملکرد نسخه اندروید تی‌وی\n• بهبود بخش علاقه‌مندی‌ها و مدیریت پلی‌لیست‌ها\n• بهبود رنگ‌بندی، تم و جلوه‌های بصری رابط کاربری",
+  "sha256": "06d5a09bc9e921fc255efd704990796ad12faa68012fa709762ecb3a9d87a6a7",
+  "sourceCommit": "b19bab7fbda9d3bc250b5dc3e1ff1f212adb1f6d"
 }
