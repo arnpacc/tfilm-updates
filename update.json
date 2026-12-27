@@ -1,10 +1,10 @@
 {
-  "versionCode": 92,
-  "versionName": "0.0.91",
-  "fileName": "tfilm-v0.0.91-release.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.0.91-release.apk",
+  "versionCode": 93,
+  "versionName": "0.0.92",
+  "fileName": "tfilm-v0.0.92-release.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.0.92-release.apk",
   "mandatory": true,
-  "changelog": "• بهبود صفحه اصلی و نمایش محتوای پیشنهادی",
-  "sha256": "e39e47d78bc302100feb532f846489350c0450c80efcb90cbcb378d7a1eacf34",
-  "sourceCommit": "f6a4bc29ee42501fe3781362705680c861a0e7f7"
+  "changelog": "بهبود عملکرد، رفع اشکالات و بروزرسانی رابط کاربری",
+  "sha256": "30ccad313384b86d3001fe7468c753a30edea6accbee590f1e0767682ee90f49",
+  "sourceCommit": "082993058879196ad7cf15f49703ccb3dd5c25ef"
 }
