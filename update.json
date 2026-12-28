@@ -1,10 +1,10 @@
 {
-  "versionCode": 100,
-  "versionName": "0.0.99",
-  "fileName": "tfilm-v0.0.99-release.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.0.99-release.apk",
+  "versionCode": 101,
+  "versionName": "0.1.0",
+  "fileName": "tfilm-v0.1.0-release.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.1.0-release.apk",
   "mandatory": true,
-  "changelog": "بهبود عملکرد، رفع اشکالات و بروزرسانی رابط کاربری",
-  "sha256": "ea08e825d5c300a381923a2c55fdefff9a065077116cf1218e3a13a07efaa56a",
-  "sourceCommit": "793f2d7ca0f799e0d68651fc1954fd4adebb3d22"
+  "changelog": "• بهینه‌سازی بخش تنظیمات و ذخیره‌سازی ترجیحات\n• بهبود طراحی و انیمیشن‌های صفحه خوشامدگویی\n• بهبود رابط کاربری و عملکرد نسخه اندروید تی‌وی",
+  "sha256": "ea57b939548664d734fefb9467a7ce363655021c4b457b055b16fe6b29302917",
+  "sourceCommit": "0d6e005287f426e6055732cef93d082c1847233f"
 }
