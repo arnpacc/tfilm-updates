@@ -1,10 +1,10 @@
 {
-  "versionCode": 103,
-  "versionName": "0.1.2",
-  "fileName": "tfilm-v0.1.2-release.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.1.2-release.apk",
+  "versionCode": 104,
+  "versionName": "0.1.3",
+  "fileName": "tfilm-v0.1.3-release.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.1.3-release.apk",
   "mandatory": true,
-  "changelog": "• بهبود صفحه جزئیات فیلم و سریال\n• بهبود رنگ‌بندی، تم و جلوه‌های بصری رابط کاربری\n• رفع مشکل نمایش و کنتراست متن‌های بخش ویژه هنگام تغییر تم\n• بهبود بخش علاقه‌مندی‌ها و مدیریت پلی‌لیست‌ها",
-  "sha256": "19ab0346c4355e5bf5f96747324424bc7ccb87afa06b48773b34aa5a61312b9e",
-  "sourceCommit": "4198bea014bc7828ce95d415343d0aa6ceca22f2"
+  "changelog": "• بهبود رنگ‌بندی، تم و جلوه‌های بصری رابط کاربری",
+  "sha256": "7ef1f8f6d3569214015eebda608949a55ed94f50bd8051becfaea65047efe93a",
+  "sourceCommit": "dbe5240d8efdacff0aaebf50614d24a0383f0f14"
 }
