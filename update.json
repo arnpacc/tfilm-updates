@@ -1,10 +1,10 @@
 {
-  "versionCode": 109,
-  "versionName": "0.1.9",
-  "fileName": "tfilm-v0.1.9-release.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.1.9-release.apk",
+  "versionCode": 111,
+  "versionName": "0.1.11",
+  "fileName": "tfilm-v0.1.11-release.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.1.11-release.apk",
   "mandatory": true,
   "changelog": "• بروزرسانی طراحی نوار ناوبری و آیکون‌های برنامه",
-  "sha256": "106af8353876c955e3d0af144639e480381e833f66269f6b671760f76cdaa36f",
-  "sourceCommit": "5e44dd75121e1c44ab4183cf9c5d193cf0eea71e"
+  "sha256": "d63fed5a184c7ccd5302ff96c894d5f6ff38d1142358b37b51d9540b967d5241",
+  "sourceCommit": "842d770f4d7083213fd1e01539f83638d1ac3356"
 }
