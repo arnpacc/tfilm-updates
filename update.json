@@ -1,10 +1,10 @@
 {
-  "versionCode": 107,
-  "versionName": "0.1.7",
-  "fileName": "tfilm-v0.1.7-release.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.1.7-release.apk",
+  "versionCode": 108,
+  "versionName": "0.1.8",
+  "fileName": "tfilm-v0.1.8-release.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/arnpacc/tfilm-updates/release/releases/tfilm-v0.1.8-release.apk",
   "mandatory": true,
-  "changelog": "• بهبود رنگ‌بندی، تم و جلوه‌های بصری رابط کاربری\n• بهبود طراحی و انیمیشن‌های صفحه خوشامدگویی",
-  "sha256": "06df121b680b845e8d794b1fcf50d05dcaab85cda19c6f25480c9039bc578800",
-  "sourceCommit": "99796c1b01046b4cb25bb11790877ed3a886d78e"
+  "changelog": "• بهبود رنگ‌بندی، تم و جلوه‌های بصری رابط کاربری",
+  "sha256": "68c7c73773f09e325a905bf629c170a7da7d6c515589647c2ea06ca7c39f882b",
+  "sourceCommit": "e07ef64d4c546afba8beb9034867c2ef1bc95b10"
 }
